@@ -1,1 +1,36 @@
-Welcome to the ox-ctrl wiki!
+# Table of Contents:
+
+**1. Introduction**
+
+**2. Open-Channel SSDs**
+_Figure 1. Solid-State Drive Geometry_
+
+**3. LightNVM**
+_Figure 2. LightNVM Ecosystem (Matias Bjørling, 2016)_
+
+**4. OX Controller**
+_Figure 3. OX Controller Layers_
+
+**4.1 OX Layers in the C code**
+
+**4.2 NVMe to MMGR I/O Command Translation**
+_Figure 4. NVMe to MMGR I/O Translation_
+_Table 1. nvm_io_cmd Fields_
+_Table 2. nvm_mmgr_io_cmd Fields_
+
+**4.3. I/O Command Flow**
+_Figure 5. OX I/O Command Flow_
+
+**4.4. DFC Implementation**
+_Table 3. Latest DFC firmware tested with OX_
+
+**4.5. DFC OX Installation**
+
+**4.6. OX Command Line**
+_Start and Debug_
+_Admin_
+_Tests_
+
+**5. OX Layer Registration**
+
+**6. OX Logs**
