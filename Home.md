@@ -13,7 +13,7 @@ _Figure 3. OX Controller Layers_
 
 **[4.1. OX Layers in the C code](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Layers-in-the-C-code)**
 
-**[4.2. NVMe to MMGR I/O Command Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-NVMe-to-MMGR-IO-Command-Translation)**  
+**[4.2. NVMe to MMGR I/O Command Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-raw-FTL-(lnvm_ftl):-NVMe-to-MMGR-Translation)**  
 _Figure 4. NVMe to MMGR I/O Translation_  
 _Table 1. nvm_io_cmd Fields_  
 _Table 2. nvm_mmgr_io_cmd Fields_  
