@@ -18,11 +18,11 @@ _Figure 4. NVMe to MMGR I/O Translation_
 _Table 1. nvm_io_cmd Fields_  
 _Table 2. nvm_mmgr_io_cmd Fields_  
 
-**[4.3. I/O Command Flow](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.3.-IO-Command-Flow)**  
-_Figure 5. OX I/O Command Flow_
-
-**[4.4. DFC Implementation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.4.-DFC-Implementation)**  
+**[4.3. DFC Implementation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.3.-DFC-Implementation)**  
 _Table 3. Latest DFC firmware tested with OX_
+
+**[4.4. I/O Command Flow](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.4.-IO-Command-Flow)**  
+_Figure 5. OX I/O Command Flow_
 
 **[4.5. DFC OX Installation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.5.-DFC-OX-Installation)**
 
