@@ -11,4 +11,4 @@
 **[4.6. OX Command Line](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.6.-OX-Command-Line)**  
 **[5. OX Layer Registration](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.-OX-Layer-Registration)**  
 **[6. OX Logs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/6.-OX-Logs)**  
-**[7. AppNVM: The Application-defined FTL](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--AppNVM:-The-Application-defined-FTL)**  
+**[7. AppNVM: A Framework for Application-specific FTLs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--AppNVM:-A-Framework-for-Application-specific-FTLs)**  
