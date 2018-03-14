@@ -55,4 +55,4 @@ _**7.1.7. Front-end LBA I/O (Module 8)**_
 _Figure 13: Read and write path at the front-end_  
 _**7.1.8. Garbage collection (GC) (Module 9)**_  
 _Figure 14: Channel-based GC strategy_  
-_7.1.9. GC configuration_  
+_**7.1.9. GC configuration**_  
