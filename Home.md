@@ -38,21 +38,21 @@ _Tests_
 **[7. AppNVM: A Framework for Application-specific FTLs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--AppNVM:-A-Framework-for-Application-specific-FTLs)**  
 
 **[7.1. Block: The AppNVM full-fledged FTL](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.1.-Block:-The-AppNVM-full-fledged-FTL)**  
-_**7.1.1. Overview**_  
+**7.1.1. Overview**  
 _Figure 6: FTL Global View_  
-_**7.1.2. Bad Block Table (Module 1)**_  
+**7.1.2. Bad Block Table (Module 1)**  
 _Figure 7: Bad Block Table layout_  
-_**7.1.3. Block Metadata (Module 2)**_  
+**7.1.3. Block Metadata (Module 2)**  
 _Figure 8: Block Metadata layout_  
-_**7.1.4. Provisioning (Modules 3 and 4)**_  
+**7.1.4. Provisioning (Modules 3 and 4)**  
 _Figure 9: Channel Provisioning design_  
 _Figure 10: Global Provisioning design_  
-_**7.1.5. Logical to physical mapping (Modules 5 and 6)**_  
+**7.1.5. Logical to physical mapping (Modules 5 and 6)**  
 _Figure 11: Mapping Strategy_  
-_**7.1.6. Back-end PPA I/O (Module 7)**_  
+**7.1.6. Back-end PPA I/O (Module 7)**  
 _Figure 12: Read LPIO command flow_  
-_**7.1.7. Front-end LBA I/O (Module 8)**_  
+**7.1.7. Front-end LBA I/O (Module 8)**  
 _Figure 13: Read and write path at the front-end_  
-_**7.1.8. Garbage collection (GC) (Module 9)**_  
+**7.1.8. Garbage collection (GC) (Module 9)**  
 _Figure 14: Channel-based GC strategy_  
-_**7.1.9. GC configuration**_  
+**7.1.9. GC configuration**  
