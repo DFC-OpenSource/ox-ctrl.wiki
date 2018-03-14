@@ -13,3 +13,12 @@
 **[6. OX Logs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/6.-OX-Logs)**  
 **[7. AppNVM: A Framework for Application-specific FTLs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--AppNVM:-A-Framework-for-Application-specific-FTLs)**  
 **[7.1. Block: The AppNVM full-fledged FTL](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.1.-Block:-The-AppNVM-full-fledged-FTL)**  
+**7.1.1. Overview**  
+**7.1.2. Bad Block Table (Module 1)**    
+**7.1.3. Block Metadata (Module 2)**  
+**7.1.4. Provisioning (Modules 3 and 4)**  
+**7.1.5. Logical to physical mapping (Modules 5 and 6)**  
+**7.1.6. Back-end PPA I/O (Module 7)**  
+**7.1.7. Front-end LBA I/O (Module 8)**  
+**7.1.8. Garbage collection (GC) (Module 9)**  
+**7.1.9. GC configuration**  
