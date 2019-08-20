@@ -26,7 +26,7 @@ _Table 3. Latest DFC firmware tested with OX_
 **[4.4. I/O Flow (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.4.-I-O-Flow-(OX-v1.4))**    
 _Figure 5. OX I/O Command Flow_
 
-**[4.5. DFC OX Installation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.5.-DFC-OX-Installation)**
+**[4.5. OX Installation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.5.-OX-Installation)** 
 
 **[4.6. OX Command Line](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.6.-OX-Command-Line)**  
 _Start and Debug_  
