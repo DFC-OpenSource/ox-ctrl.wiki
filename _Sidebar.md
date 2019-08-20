@@ -1,6 +1,6 @@
 **[Home](https://github.com/DFC-OpenSource/ox-ctrl/wiki/Home)**  
 **[1.1 Introduction (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.1.-Introduction-(OX-v1.4))**  
-**[1.2 Introduction (OX v2.6)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.2.-Introduction-(OX-v2.x))**  
+**[1.2 Introduction (OX v2.x)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.2.-Introduction-(OX-v2.x))**  
 **[2. Open Channel SSDs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/2.-Open-Channel-SSDs)**  
 **[3. LightNVM](https://github.com/DFC-OpenSource/ox-ctrl/wiki/3.-LightNVM)**  
 **[4. OX Controller](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.-OX-Controller)**  
