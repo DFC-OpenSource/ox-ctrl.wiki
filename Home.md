@@ -33,7 +33,7 @@ _Start and Debug_
 _Admin_  
 _Tests_  
 
-**[5. OX Layer Registration](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.-OX-Layer-Registration)**
+**[5.2. OX Commands (OX v2.x)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.2.-OX-Command-Line-(OX-v2.x))**
 
 **[6. OX Logs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/6.-OX-Logs)**
 
