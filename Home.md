@@ -28,7 +28,7 @@ _Figure 5. OX I/O Command Flow_
 
 **[4.5. OX Installation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.5.-OX-Installation)** 
 
-**[4.6. OX Commands (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.1.-OX-Command-Line-(OX-v1.4))**  
+**[5.1. OX Commands (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.1.-OX-Command-Line-(OX-v1.4))**  
 _Start and Debug_  
 _Admin_  
 _Tests_  
