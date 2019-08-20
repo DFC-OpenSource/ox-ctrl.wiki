@@ -34,8 +34,8 @@ _Admin_
 _Tests_  
 
 **[5.2. OX Commands (OX v2.x)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.2.-OX-Command-Line-(OX-v2.x))**  
-_Binary Commands_
-_Runtime Commands_
+_Binary Commands_  
+_Runtime Commands_  
 
 **[6. OX Logs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/6.-OX-Logs)**
 
