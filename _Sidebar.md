@@ -5,7 +5,7 @@
 **[3. LightNVM](https://github.com/DFC-OpenSource/ox-ctrl/wiki/3.-LightNVM)**  
 **[4. OX Controller](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.-OX-Controller)**  
 **[4.1. OX Libraries (OX v2.x)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Libraries-(OX-v2.x))**  
-**[4.2. The raw FTL (lnvm_ftl): NVMe to MMGR Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-raw-FTL-(lnvm_ftl):-NVMe-to-MMGR-Translation)**  
+**[4.2. The LNVM FTL (OX v1.4): NVMe to MMGR Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-LNVM-FTL-(OX-v1.4))**  
 **[4.3. DFC Implementation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.3.-DFC-Implementation)**  
 **[4.4. IO Command Flow](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.4.-IO-Command-Flow)**  
 **[4.5. DFC OX Installation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.5.-DFC-OX-Installation)**  
