@@ -4,7 +4,7 @@
 **[2. Open Channel SSDs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/2.-Open-Channel-SSDs)**  
 **[3. LightNVM](https://github.com/DFC-OpenSource/ox-ctrl/wiki/3.-LightNVM)**  
 **[4. OX Controller](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.-OX-Controller)**  
-**[4.1. OX Layers in the C code](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Layers-in-the-C-code)**  
+**[4.1. OX Library Interfaces](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Library-Interfaces)**  
 **[4.2. The raw FTL (lnvm_ftl): NVMe to MMGR Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-raw-FTL-(lnvm_ftl):-NVMe-to-MMGR-Translation)**  
 **[4.3. DFC Implementation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.3.-DFC-Implementation)**  
 **[4.4. IO Command Flow](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.4.-IO-Command-Flow)**  
