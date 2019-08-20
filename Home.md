@@ -13,7 +13,7 @@ _Figure 2. LightNVM Ecosystem (Matias Bjørling, 2016)_
 **[4. OX Controller](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.-OX-Controller)**  
 _Figure 3. OX Controller Layers_
 
-**[4.1. OX Layers in the C code](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Layers-in-the-C-code)**
+**[4.1. OX Library Interfaces](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Library-Interfaces)**
 
 **[4.2. The raw FTL (lnvm_ftl): NVMe to MMGR Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-raw-FTL-(lnvm_ftl):-NVMe-to-MMGR-Translation)**  
 _Figure 4. NVMe to MMGR I/O Translation_  
