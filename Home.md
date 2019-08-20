@@ -1,3 +1,6 @@
+**Refer to my PhD Thesis for a full description of OX System:**  
+[OX PhD Thesis by Ivan Picoli](https://itu.dk/research/dfc-data/IvanPicoli-PhDThesis-08-Jul-19-final.pdf)
+
 # Table of Contents:
 
 **[1.1. Introduction (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.1.-Introduction-(OX-v1.4))**  
