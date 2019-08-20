@@ -1,6 +1,8 @@
 # Table of Contents:
 
-**[1. Introduction](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.-Introduction)**
+**[1.1. Introduction (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.1-Introduction)**  
+
+**[1.2. Introduction (OX v2.6)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/1.2-Introduction)**
 
 **[2. Open-Channel SSDs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/2.-Open-Channel-SSDs)**  
 _Figure 1. Solid-State Drive Geometry_
