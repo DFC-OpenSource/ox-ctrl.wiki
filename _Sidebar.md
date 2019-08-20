@@ -9,7 +9,7 @@
 **[4.3. DFC Implementation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.3.-DFC-Implementation)**  
 **[4.4. I/O Flow (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.4.-I-O-Flow-(OX-v1.4))**  
 **[4.5. OX Installation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.5.-OX-Installation)**  
-**[4.6. OX Command Line (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.1.-OX-Command-Line-(OX-v1.4))**  
+**[4.6. OX Commands (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.1.-OX-Command-Line-(OX-v1.4))**  
 **[5. OX Layer Registration](https://github.com/DFC-OpenSource/ox-ctrl/wiki/5.-OX-Layer-Registration)**  
 **[6. OX Logs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/6.-OX-Logs)**  
 **[7. OX-App: A Framework for Application-specific FTLs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--OX-App:-A-Framework-for-Application-specific-FTLs)**  
