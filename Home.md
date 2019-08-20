@@ -15,7 +15,7 @@ _Figure 3. OX Controller Layers_
 
 **[4.1. OX Libraries (OX v2.x)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.1.-OX-Libraries-(OX-v2.x))**
 
-**[4.2. The raw FTL (lnvm_ftl): NVMe to MMGR Translation](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-raw-FTL-(lnvm_ftl):-NVMe-to-MMGR-Translation)**  
+**[4.2. The LNVM FTL (OX v1.4)](https://github.com/DFC-OpenSource/ox-ctrl/wiki/4.2.-The-LNVM-FTL-(OX-v1.4))**  
 _Figure 4. NVMe to MMGR I/O Translation_  
 _Table 1. nvm_io_cmd Fields_  
 _Table 2. nvm_mmgr_io_cmd Fields_  
