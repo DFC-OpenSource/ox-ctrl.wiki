@@ -37,7 +37,7 @@ _Tests_
 
 **[6. OX Logs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/6.-OX-Logs)**
 
-**[7. AppNVM: A Framework for Application-specific FTLs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--AppNVM:-A-Framework-for-Application-specific-FTLs)**  
+**[7. OX-App: A Framework for Application-specific FTLs](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.--OX-App:-A-Framework-for-Application-specific-FTLs)**  
 
 **[7.1. OX-Block: The AppNVM full-fledged FTL](https://github.com/DFC-OpenSource/ox-ctrl/wiki/7.1.-OX-Block:-The-AppNVM-full-fledged-FTL)**  
 **7.1.1. Overview**  
